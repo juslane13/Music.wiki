@@ -1,6 +1,6 @@
 Welcome to the Music wiki!
 
----TO DO List---
+# TO DO List
 
 ## General QOL Improvements
     # Chords with Flats or Sharps (e.g. C11b9 or C11#7)
